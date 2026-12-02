@@ -24,7 +24,12 @@ import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequestMapping("/api/orders")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://medquick-frontend.vercel.app",
+    "https://medquick-frontend-git-main-rohit-bhisikars-projects.vercel.app",
+    "https://medquick-frontend-qsurqupn0-rohit-bhisikars-projects.vercel.app"
+})
 @RequiredArgsConstructor
 public class OrderController {
 
